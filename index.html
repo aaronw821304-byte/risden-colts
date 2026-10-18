@@ -221,9 +221,12 @@ textarea.share{min-height:260px; font-size:.95rem; line-height:1.5}
 .formsel .chip[aria-pressed="true"]{background:var(--pitch); border-color:var(--pitch); color:#fff}
 .bench{margin-top:8px; font-size:.9rem}
 .bench b{font-weight:600}
+.opp.usopp{color:var(--gold-ink)}
+tr[data-team]{cursor:pointer}
 .xipick{margin-top:12px}
 .xipick > summary{cursor:pointer; font-weight:600; font-size:.9rem; color:var(--muted); padding:4px 0}
 body.ro .formsel, body.ro .xipick{display:none!important}
+body.ro .slot.off .tok, #static .slot.off .tok{border-color:var(--gold)}
 body.ro .slot.off .tok, #static .slot.off .tok{border-color:var(--gold)}
 .xibtns{display:flex; gap:8px; margin-top:10px}
 .xibtns .btn:first-child{flex:1}
@@ -510,6 +513,20 @@ td.rate{font-variant-numeric:tabular-nums}
 #po-osei-f:checked~#md-p-osei-f{display:flex}
 #po-agyapong-denteh-d:checked~#md-p-agyapong-denteh-d{display:flex}
 #po-baldwin-a:checked~#md-p-baldwin-a{display:flex}
+
+#mo-tm-fairlands-youth-u16-yellows:checked~#md-tm-fairlands-youth-u16-yellows{display:flex}
+#mo-tm-wormley-rovers-youth-u16-greys:checked~#md-tm-wormley-rovers-youth-u16-greys{display:flex}
+#mo-tm-harlow-tekkers-u16-blacks:checked~#md-tm-harlow-tekkers-u16-blacks{display:flex}
+#mo-tm-risden-wood-u16-colts:checked~#md-tm-risden-wood-u16-colts{display:flex}
+#mo-tm-lgce-youth-u16-silver:checked~#md-tm-lgce-youth-u16-silver{display:flex}
+#mo-tm-welwyn-pegasus-u16-cyans:checked~#md-tm-welwyn-pegasus-u16-cyans{display:flex}
+#mo-tm-thorley-manor-u16-white:checked~#md-tm-thorley-manor-u16-white{display:flex}
+#mo-tm-bsc-fc-u16-athletics:checked~#md-tm-bsc-fc-u16-athletics{display:flex}
+#mo-tm-buntingford-cougars-u16-whites:checked~#md-tm-buntingford-cougars-u16-whites{display:flex}
+#mo-tm-bedwell-rangers-u16-roma:checked~#md-tm-bedwell-rangers-u16-roma{display:flex}
+#mo-tm-bengeo-tigers-u16-sumatrans:checked~#md-tm-bengeo-tigers-u16-sumatrans{display:flex}
+#mo-tm-bury-rangers-u16-stripes:checked~#md-tm-bury-rangers-u16-stripes{display:flex}
+#mo-tm-bury-rangers-u16-blues:checked~#md-tm-bury-rangers-u16-blues{display:flex}
 </style></head>
 <body>
 <main class="wrap">
@@ -521,7 +538,7 @@ td.rate{font-variant-numeric:tabular-nums}
     </div>
   </header>
 
-<div id="static"><div class="banner">Last updated 18 Oct 2026. View only.</div><input type="radio" name="stab" id="r-home" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px" checked><input type="radio" name="stab" id="r-fixtures" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="stab" id="r-squad" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="stab" id="r-stats" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="stab" id="r-league" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bedwell" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-harlow" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-thorley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bengeo" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-harlow" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-11-welwyn" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-wormley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-lgce" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-fairlands" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-04-bedwell" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-09-20-bsc" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-buntingford" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-fairlands" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-18-bury-stripes" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-wormley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bury-blues" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-welwyn" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-bsc" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-thorley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-09-13-bengeo" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bury-stripes" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-bury-blues" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-buntingford" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-25-lgce" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-turcanu-l" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-ullah-m" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-njie-k" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-waterhouse-m" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-kassim-i" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-munyutu-j" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-webber-e" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-wallace-m" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-knox-o" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-parnham-b" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-allen-s" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-yussif-t" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-haigh-g" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-randall-r" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-osei-f" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-agyapong-denteh-d" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-baldwin-a" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><nav class="bnav" id="snav" aria-label="Sections"><label for="r-home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l3.5 2.5-1.3 4.2H9.8L8.5 9.5z"/></svg>Matchday</label><label for="r-fixtures"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Fixtures</label><label for="r-squad"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3"/><circle cx="16.5" cy="10" r="2.5"/><path d="M3.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5M14.5 15.2c2.4-.5 4.7.7 5.5 3.3"/></svg>Squad</label><label for="r-stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Stats</label><label for="r-league"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 01-8 0zM8 6H5a3 3 0 003 4M16 6h3a3 3 0 01-3 4M12 13v4M9 20h6"/></svg>League</label></nav><section class="stab" id="t-home"><section class="hero" aria-label="Next fixture"><label class="hero-in lbtn" data-for="mo-m-2026-10-25-lgce" for="mo-m-2026-10-25-lgce">
+<div id="static"><div class="banner">Last updated 18 Oct 2026. View only.</div><input type="radio" name="stab" id="r-home" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px" checked><input type="radio" name="stab" id="r-fixtures" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="stab" id="r-squad" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="stab" id="r-stats" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="stab" id="r-league" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bedwell" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-harlow" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-thorley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bengeo" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-harlow" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-11-welwyn" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-wormley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-lgce" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-fairlands" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-04-bedwell" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-09-20-bsc" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-buntingford" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-fairlands" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-18-bury-stripes" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-wormley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bury-blues" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-welwyn" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-bsc" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-thorley" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-09-13-bengeo" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-bury-stripes" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-a-bury-blues" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tbs-h-buntingford" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-m-2026-10-25-lgce" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-turcanu-l" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-ullah-m" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-njie-k" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-waterhouse-m" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-kassim-i" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-munyutu-j" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-webber-e" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-wallace-m" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-knox-o" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-parnham-b" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-allen-s" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-yussif-t" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-haigh-g" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-randall-r" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-osei-f" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-agyapong-denteh-d" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="po-baldwin-a" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-fairlands-youth-u16-yellows" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-wormley-rovers-youth-u16-greys" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-harlow-tekkers-u16-blacks" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-risden-wood-u16-colts" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-lgce-youth-u16-silver" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-welwyn-pegasus-u16-cyans" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-thorley-manor-u16-white" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-bsc-fc-u16-athletics" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-buntingford-cougars-u16-whites" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-bedwell-rangers-u16-roma" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-bengeo-tigers-u16-sumatrans" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-bury-rangers-u16-stripes" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="checkbox" id="mo-tm-bury-rangers-u16-blues" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><nav class="bnav" id="snav" aria-label="Sections"><label for="r-home"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l3.5 2.5-1.3 4.2H9.8L8.5 9.5z"/></svg>Matchday</label><label for="r-fixtures"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Fixtures</label><label for="r-squad"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="3"/><circle cx="16.5" cy="10" r="2.5"/><path d="M3.5 19c.8-3 3-4.5 5.5-4.5s4.7 1.5 5.5 4.5M14.5 15.2c2.4-.5 4.7.7 5.5 3.3"/></svg>Squad</label><label for="r-stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg>Stats</label><label for="r-league"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 01-8 0zM8 6H5a3 3 0 003 4M16 6h3a3 3 0 01-3 4M12 13v4M9 20h6"/></svg>League</label></nav><section class="stab" id="t-home"><section class="hero" aria-label="Next fixture"><label class="hero-in lbtn" data-for="mo-m-2026-10-25-lgce" for="mo-m-2026-10-25-lgce">
     <p class="hero-k">Next up <span class="pill-count">In 7 days</span></p>
     <div class="hero-fix"><span class="us">Colts away at</span>LGCE Youth U16 Silver</div>
     <p class="hero-meta"><span><b>Sunday 25 October</b></span><span>KO 12:15</span><span>League</span></p>
@@ -820,9 +837,9 @@ td.rate{font-variant-numeric:tabular-nums}
   </table></div>
   <p class="note">Apps and starts only count games where you've marked who played. Rtg is the average match rating out of 10, from the Ratings tab on each match.</p></section><section class="stab" id="t-league"><div class="tblwrap"><table>
     <thead><tr><th>Pos</th><th class="team">Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr></thead>
-    <tbody><tr class=""><td>1</td><td class="team">Fairlands Youth Yellows</td><td>6</td><td>6</td><td>0</td><td>0</td><td>+30</td><td class="pts">18</td></tr><tr class=""><td>2</td><td class="team">Wormley Rovers Youth Greys</td><td>6</td><td>5</td><td>0</td><td>1</td><td>+11</td><td class="pts">15</td></tr><tr class=""><td>3</td><td class="team">Harlow Tekkers Blacks</td><td>5</td><td>4</td><td>0</td><td>1</td><td>+17</td><td class="pts">12</td></tr><tr class="us"><td>4</td><td class="team">Risden Wood Colts</td><td>5</td><td>3</td><td>2</td><td>0</td><td>+10</td><td class="pts">11</td></tr><tr class=""><td>5</td><td class="team">LGCE Youth Silver</td><td>5</td><td>3</td><td>1</td><td>1</td><td>+17</td><td class="pts">10</td></tr><tr class=""><td>6</td><td class="team">Welwyn Pegasus Cyans</td><td>6</td><td>3</td><td>0</td><td>3</td><td>-5</td><td class="pts">9</td></tr><tr class=""><td>7</td><td class="team">Thorley Manor White</td><td>4</td><td>2</td><td>1</td><td>1</td><td>+12</td><td class="pts">7</td></tr><tr class=""><td>8</td><td class="team">Buntingford Cougars Whites</td><td>6</td><td>2</td><td>0</td><td>4</td><td>-13</td><td class="pts">6</td></tr><tr class=""><td>9</td><td class="team">BSC FC Athletics</td><td>5</td><td>1</td><td>1</td><td>3</td><td>-2</td><td class="pts">4</td></tr><tr class=""><td>10</td><td class="team">Bedwell Rangers Roma</td><td>6</td><td>1</td><td>0</td><td>5</td><td>-25</td><td class="pts">3</td></tr><tr class=""><td>11</td><td class="team">Bengeo Tigers Sumatrans</td><td>3</td><td>0</td><td>1</td><td>2</td><td>-9</td><td class="pts">1</td></tr><tr class=""><td>12</td><td class="team">Bury Rangers Stripes</td><td>5</td><td>0</td><td>0</td><td>5</td><td>-19</td><td class="pts">0</td></tr><tr class=""><td>13</td><td class="team">Bury Rangers Blues</td><td>4</td><td>0</td><td>0</td><td>4</td><td>-24</td><td class="pts">0</td></tr></tbody>
+    <tbody><tr class="click " data-team="fairlands-youth-u16-yellows"><td>1</td><td class="team"><label for="mo-tm-fairlands-youth-u16-yellows" class="cellnk">Fairlands Youth Yellows</label></td><td>6</td><td>6</td><td>0</td><td>0</td><td>+30</td><td class="pts">18</td></tr><tr class="click " data-team="wormley-rovers-youth-u16-greys"><td>2</td><td class="team"><label for="mo-tm-wormley-rovers-youth-u16-greys" class="cellnk">Wormley Rovers Youth Greys</label></td><td>6</td><td>5</td><td>0</td><td>1</td><td>+11</td><td class="pts">15</td></tr><tr class="click " data-team="harlow-tekkers-u16-blacks"><td>3</td><td class="team"><label for="mo-tm-harlow-tekkers-u16-blacks" class="cellnk">Harlow Tekkers Blacks</label></td><td>5</td><td>4</td><td>0</td><td>1</td><td>+17</td><td class="pts">12</td></tr><tr class="click us" data-team="risden-wood-u16-colts"><td>4</td><td class="team"><label for="mo-tm-risden-wood-u16-colts" class="cellnk">Risden Wood Colts</label></td><td>5</td><td>3</td><td>2</td><td>0</td><td>+10</td><td class="pts">11</td></tr><tr class="click " data-team="lgce-youth-u16-silver"><td>5</td><td class="team"><label for="mo-tm-lgce-youth-u16-silver" class="cellnk">LGCE Youth Silver</label></td><td>5</td><td>3</td><td>1</td><td>1</td><td>+17</td><td class="pts">10</td></tr><tr class="click " data-team="welwyn-pegasus-u16-cyans"><td>6</td><td class="team"><label for="mo-tm-welwyn-pegasus-u16-cyans" class="cellnk">Welwyn Pegasus Cyans</label></td><td>6</td><td>3</td><td>0</td><td>3</td><td>-5</td><td class="pts">9</td></tr><tr class="click " data-team="thorley-manor-u16-white"><td>7</td><td class="team"><label for="mo-tm-thorley-manor-u16-white" class="cellnk">Thorley Manor White</label></td><td>4</td><td>2</td><td>1</td><td>1</td><td>+12</td><td class="pts">7</td></tr><tr class="click " data-team="bsc-fc-u16-athletics"><td>8</td><td class="team"><label for="mo-tm-bsc-fc-u16-athletics" class="cellnk">BSC FC Athletics</label></td><td>6</td><td>2</td><td>1</td><td>3</td><td>0</td><td class="pts">7</td></tr><tr class="click " data-team="buntingford-cougars-u16-whites"><td>9</td><td class="team"><label for="mo-tm-buntingford-cougars-u16-whites" class="cellnk">Buntingford Cougars Whites</label></td><td>6</td><td>2</td><td>0</td><td>4</td><td>-13</td><td class="pts">6</td></tr><tr class="click " data-team="bedwell-rangers-u16-roma"><td>10</td><td class="team"><label for="mo-tm-bedwell-rangers-u16-roma" class="cellnk">Bedwell Rangers Roma</label></td><td>6</td><td>1</td><td>0</td><td>5</td><td>-25</td><td class="pts">3</td></tr><tr class="click " data-team="bengeo-tigers-u16-sumatrans"><td>11</td><td class="team"><label for="mo-tm-bengeo-tigers-u16-sumatrans" class="cellnk">Bengeo Tigers Sumatrans</label></td><td>4</td><td>0</td><td>1</td><td>3</td><td>-11</td><td class="pts">1</td></tr><tr class="click " data-team="bury-rangers-u16-stripes"><td>12</td><td class="team"><label for="mo-tm-bury-rangers-u16-stripes" class="cellnk">Bury Rangers Stripes</label></td><td>5</td><td>0</td><td>0</td><td>5</td><td>-19</td><td class="pts">0</td></tr><tr class="click " data-team="bury-rangers-u16-blues"><td>13</td><td class="team"><label for="mo-tm-bury-rangers-u16-blues" class="cellnk">Bury Rangers Blues</label></td><td>4</td><td>0</td><td>0</td><td>4</td><td>-24</td><td class="pts">0</td></tr></tbody>
   </table></div>
-  <p class="note">Snapshot of the official table from 18 October 2026. <a href="https://mitoofootball.com/LeagueTab.cfm?TblName=Matches&amp;DivisionID=998&amp;LeagueCode=MHRML2026" target="_blank" rel="noopener">Open the live table on Mitoo</a></p></section><div class="smodal" id="md-tbs-h-bedwell"><label class="smodal-bg" for="mo-tbs-h-bedwell" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>v Bedwell Rangers U16 Roma</h3><label class="x" for="mo-tbs-h-bedwell" aria-label="Close">×</label></div><div class="sheet-scroll"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-details" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-squad" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px" checked><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-result" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-ratings" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-wrap" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><div class="sv mtv-tbs-h-bedwell-details"><div class="mtabs" role="tablist"><label role="tab" aria-selected="true" data-for="@mtab:details" for="mt-tbs-h-bedwell-details" class="lbtn">Details</label><label role="tab" aria-selected="false" data-for="@mtab:squad" for="mt-tbs-h-bedwell-squad" class="lbtn">Squad</label><label role="tab" aria-selected="false" data-for="@mtab:result" for="mt-tbs-h-bedwell-result" class="lbtn">Result</label><label role="tab" aria-selected="false" data-for="@mtab:ratings" for="mt-tbs-h-bedwell-ratings" class="lbtn">Ratings</label><label role="tab" aria-selected="false" data-for="@mtab:wrap" for="mt-tbs-h-bedwell-wrap" class="lbtn">Wrap-up</label></div>
+  <p class="note">Tap a team to see their results. Snapshot of the official table from 18 October 2026. <a href="https://mitoofootball.com/LeagueTab.cfm?TblName=Matches&amp;DivisionID=998&amp;LeagueCode=MHRML2026" target="_blank" rel="noopener">Open the live table on Mitoo</a></p></section><div class="smodal" id="md-tbs-h-bedwell"><label class="smodal-bg" for="mo-tbs-h-bedwell" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>v Bedwell Rangers U16 Roma</h3><label class="x" for="mo-tbs-h-bedwell" aria-label="Close">×</label></div><div class="sheet-scroll"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-details" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-squad" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px" checked><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-result" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-ratings" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><input type="radio" name="mt-tbs-h-bedwell" id="mt-tbs-h-bedwell-wrap" style="position:fixed;top:0;left:0;opacity:0;pointer-events:none;width:1px;height:1px"><div class="sv mtv-tbs-h-bedwell-details"><div class="mtabs" role="tablist"><label role="tab" aria-selected="true" data-for="@mtab:details" for="mt-tbs-h-bedwell-details" class="lbtn">Details</label><label role="tab" aria-selected="false" data-for="@mtab:squad" for="mt-tbs-h-bedwell-squad" class="lbtn">Squad</label><label role="tab" aria-selected="false" data-for="@mtab:result" for="mt-tbs-h-bedwell-result" class="lbtn">Result</label><label role="tab" aria-selected="false" data-for="@mtab:ratings" for="mt-tbs-h-bedwell-ratings" class="lbtn">Ratings</label><label role="tab" aria-selected="false" data-for="@mtab:wrap" for="mt-tbs-h-bedwell-wrap" class="lbtn">Wrap-up</label></div>
     <div class="fs"><label class="lab" for="f-opp">Opponent</label><input class="in" data-f="opponent" value="Bedwell Rangers U16 Roma" placeholder="e.g. Bedwell Rangers U16 Roma" autocomplete="off" disabled=""></div>
     <div class="fs grid2">
       <div><label class="lab" for="f-date">Date</label><input class="in" type="date" data-f="date" value="" disabled=""></div>
@@ -1869,7 +1886,571 @@ td.rate{font-variant-numeric:tabular-nums}
     </div>
     <p class="note">0.00 goal involvements per game. 1 clean sheet in 5 starts.</p>
     
-    <div class="fs"><span class="lab">Game by game</span><div class="logrow "><div><b>18 Oct</b> at Bury Rangers U16 Stripes <span class="res-W">8–2</span></div><div class="lr"><span class="role">Started</span> <b>7/10</b></div></div><div class="logrow "><div><b>11 Oct</b> v Welwyn Pegasus U16 Cyans <span class="res-W">2–0</span></div><div class="lr"><span class="role">Started</span> <b>8/10</b></div></div><div class="logrow "><div><b>4 Oct</b> at Bedwell Rangers U16 Roma <span class="res-W">4–2</span></div><div class="lr"><span class="role">Started</span> <b>7/10</b></div></div><div class="logrow "><div><b>20 Sept</b> v BSC FC U16 Athletics <span class="res-D">2–2</span></div><div class="lr"><span class="role">Started</span> <b>7/10</b></div></div><div class="logrow "><div><b>13 Sept</b> at Bengeo Tigers U16 Sumatrans <span class="res-D">4–4</span></div><div class="lr"><span class="role">Started</span> <b>6/10</b></div></div></div></div></div></div></div></div></div></div>
+    <div class="fs"><span class="lab">Game by game</span><div class="logrow "><div><b>18 Oct</b> at Bury Rangers U16 Stripes <span class="res-W">8–2</span></div><div class="lr"><span class="role">Started</span> <b>7/10</b></div></div><div class="logrow "><div><b>11 Oct</b> v Welwyn Pegasus U16 Cyans <span class="res-W">2–0</span></div><div class="lr"><span class="role">Started</span> <b>8/10</b></div></div><div class="logrow "><div><b>4 Oct</b> at Bedwell Rangers U16 Roma <span class="res-W">4–2</span></div><div class="lr"><span class="role">Started</span> <b>7/10</b></div></div><div class="logrow "><div><b>20 Sept</b> v BSC FC U16 Athletics <span class="res-D">2–2</span></div><div class="lr"><span class="role">Started</span> <b>7/10</b></div></div><div class="logrow "><div><b>13 Sept</b> at Bengeo Tigers U16 Sumatrans <span class="res-D">4–4</span></div><div class="lr"><span class="role">Started</span> <b>6/10</b></div></div></div></div></div></div><div class="smodal" id="md-tm-fairlands-youth-u16-yellows"><label class="smodal-bg" for="mo-tm-fairlands-youth-u16-yellows" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Fairlands Youth Yellows</h3><label class="x" for="mo-tm-fairlands-youth-u16-yellows" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">1st of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">18</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">6</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">6-0-0</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">36:6</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp W">W</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp W">W</span></span></div>
+    
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res W">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Bury Rangers Blues</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">13–0</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Thorley Manor White</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">4–3</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Buntingford Cougars Whites</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">6–0</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Bury Rangers Stripes</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">5–1</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Welwyn Pegasus Cyans</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">4–2</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at BSC FC Athletics</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">4–0</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-wormley-rovers-youth-u16-greys"><label class="smodal-bg" for="mo-tm-wormley-rovers-youth-u16-greys" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Wormley Rovers Youth Greys</h3><label class="x" for="mo-tm-wormley-rovers-youth-u16-greys" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">2nd of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">15</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">6</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">5-0-1</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">27:16</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp W">W</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp L">L</span></span></div>
+    
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res L">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Thorley Manor White</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">0–8</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v BSC FC Athletics</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">3–2</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Bury Rangers Blues</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">9–2</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Harlow Tekkers Blacks</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">3–2</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Bury Rangers Stripes</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">7–1</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Bedwell Rangers Roma</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">5–1</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-harlow-tekkers-u16-blacks"><label class="smodal-bg" for="mo-tm-harlow-tekkers-u16-blacks" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Harlow Tekkers Blacks</h3><label class="x" for="mo-tm-harlow-tekkers-u16-blacks" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">3rd of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">12</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">5</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">4-0-1</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">26:9</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp W">W</span><span class="fp L">L</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp W">W</span></span></div>
+    
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res W">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Welwyn Pegasus Cyans</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">6–1</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Bury Rangers Stripes</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">5–3</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Bengeo Tigers Sumatrans</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">6–1</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Wormley Rovers Youth Greys</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">2–3</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Bedwell Rangers Roma</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">7–1</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-risden-wood-u16-colts"><label class="smodal-bg" for="mo-tm-risden-wood-u16-colts" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Risden Wood Colts</h3><label class="x" for="mo-tm-risden-wood-u16-colts" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">4th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">11</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">5</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">3-2-0</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">20:10</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp D">D</span><span class="fp D">D</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp W">W</span></span></div>
+    
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res W">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Bury Rangers Stripes</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">8–2</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Welwyn Pegasus Cyans</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">2–0</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Bedwell Rangers Roma</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">4–2</div>
+    </div>
+    <div class="row res D">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v BSC FC Athletics</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">2–2</div>
+    </div>
+    <div class="row res D">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Bengeo Tigers Sumatrans</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">4–4</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-lgce-youth-u16-silver"><label class="smodal-bg" for="mo-tm-lgce-youth-u16-silver" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>LGCE Youth Silver</h3><label class="x" for="mo-tm-lgce-youth-u16-silver" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">5th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">10</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">5</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">3-1-1</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">24:7</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp D">D</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp L">L</span><span class="fp W">W</span></span></div>
+    <div class="banner" style="margin-top:12px">Colts play them next: Sunday 25 October, away, KO 12:15.</div>
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res W">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Bedwell Rangers Roma</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">13–1</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v BSC FC Athletics</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–5</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Bengeo Tigers Sumatrans</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">5–1</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Buntingford Cougars Whites</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">5–0</div>
+    </div>
+    <div class="row res D">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Thorley Manor White</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">0–0</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-welwyn-pegasus-u16-cyans"><label class="smodal-bg" for="mo-tm-welwyn-pegasus-u16-cyans" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Welwyn Pegasus Cyans</h3><label class="x" for="mo-tm-welwyn-pegasus-u16-cyans" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">6th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">9</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">6</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">3-0-3</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">9:14</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp L">L</span><span class="fp W">W</span><span class="fp W">W</span><span class="fp L">L</span><span class="fp L">L</span></span></div>
+    
+    <p class="note">Colts v them so far: W 2–0</p>
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res L">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Harlow Tekkers Blacks</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–6</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp usopp">at Risden Wood Colts</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">0–2</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Bury Rangers Stripes</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–0</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Bury Rangers Blues</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">3–1</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Fairlands Youth Yellows</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">2–4</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Buntingford Cougars Whites</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">2–1</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-thorley-manor-u16-white"><label class="smodal-bg" for="mo-tm-thorley-manor-u16-white" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Thorley Manor White</h3><label class="x" for="mo-tm-thorley-manor-u16-white" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">7th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">7</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">4</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">2-1-1</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">18:6</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp D">D</span><span class="fp W">W</span><span class="fp L">L</span><span class="fp W">W</span></span></div>
+    
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res W">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Wormley Rovers Youth Greys</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">8–0</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Fairlands Youth Yellows</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">3–4</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Buntingford Cougars Whites</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">7–2</div>
+    </div>
+    <div class="row res D">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at LGCE Youth Silver</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">0–0</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-bsc-fc-u16-athletics"><label class="smodal-bg" for="mo-tm-bsc-fc-u16-athletics" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>BSC FC Athletics</h3><label class="x" for="mo-tm-bsc-fc-u16-athletics" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">8th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">7</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">6</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">2-1-3</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">16:16</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp D">D</span><span class="fp L">L</span><span class="fp W">W</span><span class="fp L">L</span><span class="fp W">W</span></span></div>
+    
+    <p class="note">Colts v them so far: D 2–2</p>
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res W">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Bengeo Tigers Sumatrans</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">6–4</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Wormley Rovers Youth Greys</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">2–3</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at LGCE Youth Silver</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">5–1</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Bedwell Rangers Roma</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–2</div>
+    </div>
+    <div class="row res D">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp usopp">at Risden Wood Colts</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">2–2</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Fairlands Youth Yellows</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">0–4</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-buntingford-cougars-u16-whites"><label class="smodal-bg" for="mo-tm-buntingford-cougars-u16-whites" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Buntingford Cougars Whites</h3><label class="x" for="mo-tm-buntingford-cougars-u16-whites" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">9th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">6</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">6</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">2-0-4</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">12:25</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span><span class="fp W">W</span><span class="fp W">W</span></span></div>
+    
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res W">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Bedwell Rangers Roma</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">3–1</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Bury Rangers Blues</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">6–4</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Fairlands Youth Yellows</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">0–6</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Thorley Manor White</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">2–7</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v LGCE Youth Silver</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">0–5</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Welwyn Pegasus Cyans</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">1–2</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-bedwell-rangers-u16-roma"><label class="smodal-bg" for="mo-tm-bedwell-rangers-u16-roma" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Bedwell Rangers Roma</h3><label class="x" for="mo-tm-bedwell-rangers-u16-roma" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">10th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">3</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">6</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">1-0-5</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">8:33</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp L">L</span><span class="fp W">W</span><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span></span></div>
+    
+    <p class="note">Colts v them so far: W 4–2</p>
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res L">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Buntingford Cougars Whites</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">1–3</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v LGCE Youth Silver</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–13</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp usopp">v Risden Wood Colts</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">2–4</div>
+    </div>
+    <div class="row res W">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at BSC FC Athletics</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">2–1</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Harlow Tekkers Blacks</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">1–7</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Wormley Rovers Youth Greys</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–5</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-bengeo-tigers-u16-sumatrans"><label class="smodal-bg" for="mo-tm-bengeo-tigers-u16-sumatrans" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Bengeo Tigers Sumatrans</h3><label class="x" for="mo-tm-bengeo-tigers-u16-sumatrans" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">11th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">1</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">4</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">0-1-3</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">10:21</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp D">D</span><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span></span></div>
+    
+    <p class="note">Colts v them so far: D 4–4</p>
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res L">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at BSC FC Athletics</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">4–6</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Harlow Tekkers Blacks</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–6</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at LGCE Youth Silver</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">1–5</div>
+    </div>
+    <div class="row res D">
+      <div class="dt"><div class="d">13</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp usopp">v Risden Wood Colts</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">4–4</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-bury-rangers-u16-stripes"><label class="smodal-bg" for="mo-tm-bury-rangers-u16-stripes" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Bury Rangers Stripes</h3><label class="x" for="mo-tm-bury-rangers-u16-stripes" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">12th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">0</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">5</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">0-0-5</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">7:26</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span></span></div>
+    
+    <p class="note">Colts v them so far: W 8–2</p>
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res L">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp usopp">v Risden Wood Colts</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">2–8</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Harlow Tekkers Blacks</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">3–5</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Welwyn Pegasus Cyans</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">0–1</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">v Fairlands Youth Yellows</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">1–5</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">20</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Wormley Rovers Youth Greys</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">1–7</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div><div class="smodal" id="md-tm-bury-rangers-u16-blues"><label class="smodal-bg" for="mo-tm-bury-rangers-u16-blues" aria-label="Close"></label><div class="smodal-card"><div class="sheet-head"><h3>Bury Rangers Blues</h3><label class="x" for="mo-tm-bury-rangers-u16-blues" aria-label="Close">×</label></div><div class="sheet-scroll">
+    <p class="note" style="margin:10px 0 0">13th of 13 in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">0</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">4</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">0-0-4</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">7:31</div><div class="l">Goals</div></div>
+    </div>
+    <div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form"><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span><span class="fp L">L</span></span></div>
+    
+    
+    <h2 class="h2">Results</h2><div class="list">
+    <div class="row res L">
+      <div class="dt"><div class="d">18</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Fairlands Youth Yellows</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">0–13</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">11</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">v Buntingford Cougars Whites</div>
+        <div class="sub"><span class="tag">Home</span></div></div>
+      <div class="score">4–6</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">4</div><div class="m">Oct</div></div>
+      <div class="mid"><div class="opp ">at Wormley Rovers Youth Greys</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">2–9</div>
+    </div>
+    <div class="row res L">
+      <div class="dt"><div class="d">27</div><div class="m">Sept</div></div>
+      <div class="mid"><div class="opp ">at Welwyn Pegasus Cyans</div>
+        <div class="sub"><span class="tag">Away</span></div></div>
+      <div class="score">1–3</div>
+    </div></div>
+    <p class="note">Results from Mitoo, as of 18 October.</p></div></div></div></div></div></div></div></div></div></div>
   <div id="banner"></div>
   <section id="panel" aria-live="polite"></section>
 </main>
@@ -1891,13 +2472,13 @@ td.rate{font-variant-numeric:tabular-nums}
 </dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script type="application/json" id="snapshot">{"asOf": "2026-10-18", "matches": [{"appearances": ["munyutu-j", "osei-f", "turcanu-l", "agyapong-denteh-d", "allen-s", "baldwin-a", "haigh-g", "kassim-i", "knox-o", "njie-k", "parnham-b", "randall-r", "waterhouse-m", "webber-e", "yussif-t"], "assists": {"munyutu-j": 1, "njie-k": 1, "osei-f": 1, "randall-r": 1}, "availability": {}, "cards": {}, "competition": "League", "date": "2026-09-13", "goalsAgainst": 4, "goalsFor": 4, "kickoff": "10:00", "kit": "", "lineup": [], "meet": "", "opponent": "Bengeo Tigers U16 Sumatrans", "ownGoals": 0, "potm": "munyutu-j", "ratings": {"agyapong-denteh-d": 6, "allen-s": 6, "baldwin-a": 6, "haigh-g": 7, "kassim-i": 6, "knox-o": 6, "munyutu-j": 8, "njie-k": 6, "osei-f": 8, "parnham-b": 6, "randall-r": 6, "turcanu-l": 7, "waterhouse-m": 6, "webber-e": 7, "yussif-t": 7}, "scorers": {"munyutu-j": 1, "osei-f": 2, "turcanu-l": 1}, "status": "played", "subs": ["osei-f", "turcanu-l", "allen-s"], "venue": "A", "venueNotes": "", "id": "m-2026-09-13-bengeo"}, {"appearances": ["munyutu-j", "osei-f", "turcanu-l", "agyapong-denteh-d", "allen-s", "baldwin-a", "haigh-g", "kassim-i", "knox-o", "njie-k", "parnham-b", "randall-r", "ullah-m", "wallace-m", "waterhouse-m", "webber-e", "yussif-t"], "assists": {"osei-f": 2}, "availability": {}, "cards": {}, "competition": "League", "date": "2026-09-20", "goalsAgainst": 2, "goalsFor": 2, "kickoff": "12:30", "kit": "Red Kit", "lineup": [], "meet": "12:00", "opponent": "BSC FC U16 Athletics", "ownGoals": 1, "potm": "turcanu-l", "ratings": {"agyapong-denteh-d": 6, "allen-s": 6, "baldwin-a": 7, "haigh-g": 6, "kassim-i": 6, "knox-o": 6, "munyutu-j": 6, "njie-k": 6, "osei-f": 6, "parnham-b": 6, "randall-r": 7, "turcanu-l": 7, "ullah-m": 6, "wallace-m": 6, "waterhouse-m": 6, "webber-e": 6, "yussif-t": 6}, "scorers": {"osei-f": 1}, "status": "played", "subs": ["agyapong-denteh-d", "ullah-m", "njie-k", "parnham-b", "webber-e"], "venue": "H", "venueNotes": "Please park in Bowls Club car park our pitch is the top pitch behind the club this week.", "id": "m-2026-09-20-bsc"}, {"appearances": ["baldwin-a", "parnham-b", "webber-e", "njie-k", "turcanu-l", "wallace-m", "knox-o", "randall-r", "allen-s", "ullah-m", "yussif-t", "agyapong-denteh-d", "osei-f", "haigh-g", "kassim-i", "munyutu-j", "waterhouse-m"], "assists": {"osei-f": 1, "waterhouse-m": 1, "yussif-t": 1}, "availability": {"agyapong-denteh-d": "in", "allen-s": "in", "baldwin-a": "in", "haigh-g": "in", "kassim-i": "in", "knox-o": "in", "munyutu-j": "in", "njie-k": "in", "osei-f": "in", "parnham-b": "in", "randall-r": "in", "turcanu-l": "in", "ullah-m": "in", "wallace-m": "in", "waterhouse-m": "in", "webber-e": "in", "yussif-t": "in"}, "cards": {}, "competition": "League", "date": "2026-10-04", "goalsAgainst": 2, "goalsFor": 4, "kickoff": "", "kit": "Blue", "lineup": ["baldwin-a", "parnham-b", "webber-e", "njie-k", "turcanu-l", "wallace-m", "knox-o", "randall-r", "allen-s", "ullah-m", "yussif-t"], "meet": "14:00", "opponent": "Bedwell Rangers U16 Roma", "ownGoals": 0, "potm": "osei-f", "ratings": {"agyapong-denteh-d": 7, "allen-s": 7, "baldwin-a": 7, "haigh-g": 6, "kassim-i": 6, "knox-o": 6, "munyutu-j": 6, "njie-k": 7, "osei-f": 9, "parnham-b": 6, "randall-r": 7, "turcanu-l": 6, "ullah-m": 7, "wallace-m": 7, "waterhouse-m": 7, "webber-e": 7, "yussif-t": 7}, "scorers": {"osei-f": 3, "yussif-t": 1}, "status": "played", "subs": ["agyapong-denteh-d", "osei-f", "haigh-g", "kassim-i", "munyutu-j", "waterhouse-m"], "venue": "A", "venueNotes": "", "id": "m-2026-10-04-bedwell"}, {"appearances": ["baldwin-a", "osei-f", "haigh-g", "agyapong-denteh-d", "munyutu-j", "kassim-i", "wallace-m", "waterhouse-m", "randall-r", "allen-s", "yussif-t", "knox-o", "turcanu-l", "ullah-m"], "assists": {"munyutu-j": 1, "yussif-t": 1}, "availability": {"agyapong-denteh-d": "in", "allen-s": "in", "baldwin-a": "in", "haigh-g": "in", "kassim-i": "in", "knox-o": "in", "munyutu-j": "in", "njie-k": "out", "osei-f": "in", "parnham-b": "out", "randall-r": "in", "turcanu-l": "in", "ullah-m": "in", "wallace-m": "in", "waterhouse-m": "in", "webber-e": "out", "yussif-t": "in"}, "cards": {}, "competition": "League", "date": "2026-10-11", "goalsAgainst": 0, "goalsFor": 2, "kickoff": "10:00", "kit": "Red Kit", "lineup": ["baldwin-a", "agyapong-denteh-d", "osei-f", "haigh-g", "kassim-i", "munyutu-j", "waterhouse-m", "wallace-m", "randall-r", "ullah-m", "allen-s"], "meet": "09:30", "opponent": "Welwyn Pegasus U16 Cyans", "ownGoals": 0, "potm": "waterhouse-m", "ratings": {"agyapong-denteh-d": 6, "allen-s": 6, "baldwin-a": 8, "haigh-g": 6, "kassim-i": 7, "knox-o": 7, "munyutu-j": 6, "osei-f": 7, "randall-r": 6, "turcanu-l": 7, "ullah-m": 7, "wallace-m": 7, "waterhouse-m": 9, "yussif-t": 7}, "scorers": {"osei-f": 2}, "status": "played", "subs": ["knox-o", "turcanu-l", "yussif-t"], "venue": "H", "venueNotes": "Please park in Bowls Club car park our pitch is the top pitch behind the club this week.", "id": "m-2026-10-11-welwyn"}, {"appearances": ["baldwin-a", "parnham-b", "agyapong-denteh-d", "webber-e", "osei-f", "njie-k", "turcanu-l", "waterhouse-m", "knox-o", "yussif-t", "randall-r", "allen-s", "haigh-g", "kassim-i", "munyutu-j", "ullah-m", "wallace-m"], "assists": {"agyapong-denteh-d": 1, "njie-k": 1, "parnham-b": 1, "randall-r": 1, "wallace-m": 1, "yussif-t": 3}, "availability": {"agyapong-denteh-d": "in", "allen-s": "in", "baldwin-a": "in", "haigh-g": "in", "kassim-i": "in", "knox-o": "in", "munyutu-j": "in", "njie-k": "in", "osei-f": "in", "parnham-b": "in", "randall-r": "in", "turcanu-l": "in", "ullah-m": "in", "wallace-m": "in", "waterhouse-m": "in", "webber-e": "in", "yussif-t": "in"}, "cards": {}, "competition": "League", "date": "2026-10-18", "formation": "4-3-3", "goalsAgainst": 2, "goalsFor": 8, "kickoff": "14:00", "kit": "Blue", "lineup": ["baldwin-a", "parnham-b", "agyapong-denteh-d", "webber-e", "osei-f", "njie-k", "turcanu-l", "waterhouse-m", "knox-o", "yussif-t", "randall-r"], "meet": "13:30", "opponent": "Bury Rangers U16 Stripes", "ownGoals": 0, "pitch": ["baldwin-a", "parnham-b", "webber-e", "waterhouse-m", "knox-o", "yussif-t", "njie-k", "randall-r", "turcanu-l", "osei-f", "agyapong-denteh-d"], "potm": "osei-f", "ratings": {"agyapong-denteh-d": 7, "allen-s": 7, "baldwin-a": 7, "haigh-g": 7, "kassim-i": 8, "knox-o": 7, "munyutu-j": 7, "njie-k": 8, "osei-f": 9, "parnham-b": 7, "randall-r": 7, "turcanu-l": 7, "wallace-m": 7, "waterhouse-m": 7, "webber-e": 8, "yussif-t": 7}, "scorers": {"kassim-i": 1, "osei-f": 7}, "status": "played", "subs": ["allen-s", "haigh-g", "kassim-i", "munyutu-j", "ullah-m", "wallace-m"], "venue": "A", "venueNotes": "", "id": "m-2026-10-18-bury-stripes"}, {"appearances": [], "assists": {}, "availability": {}, "cards": {}, "competition": "League", "date": "2026-10-25", "formation": "4-3-3", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "12:15", "kit": "TBC", "lineup": [], "meet": "11:45", "opponent": "LGCE Youth U16 Silver", "ownGoals": 0, "pitch": [], "potm": "", "ratings": {}, "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "venueNotes": "TBC", "id": "m-2026-10-25-lgce"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "BSC FC U16 Athletics", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-bsc"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Buntingford Cougars U16 Whites", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-buntingford"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bury Rangers U16 Blues", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-bury-blues"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Fairlands Youth U16 Yellows", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-fairlands"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Harlow Tekkers U16 Blacks", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-harlow"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Thorley Manor U16 White", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-thorley"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Welwyn Pegasus U16 Cyans", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-welwyn"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Wormley Rovers Youth U16 Greys", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-wormley"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bedwell Rangers U16 Roma", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bedwell"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bengeo Tigers U16 Sumatrans", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bengeo"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Buntingford Cougars U16 Whites", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-buntingford"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bury Rangers U16 Blues", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bury-blues"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bury Rangers U16 Stripes", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bury-stripes"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Fairlands Youth U16 Yellows", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-fairlands"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Harlow Tekkers U16 Blacks", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-harlow"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "LGCE Youth U16 Silver", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-lgce"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Thorley Manor U16 White", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-thorley"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Wormley Rovers Youth U16 Greys", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-wormley"}], "players": [{"name": "David Denteh", "number": "", "position": "FWD", "id": "agyapong-denteh-d"}, {"name": "Stanley Allen", "number": "", "position": "DEF", "id": "allen-s"}, {"name": "Aleksander Baldwin", "number": "", "position": "GK", "id": "baldwin-a"}, {"name": "George Haigh", "number": "", "position": "DEF", "id": "haigh-g"}, {"name": "Iddriss Kassim", "number": "", "position": "MID", "id": "kassim-i"}, {"name": "Oscar Knox", "number": "", "position": "DEF", "id": "knox-o"}, {"name": "JohnPaul Munyutu", "number": "", "position": "FWD", "id": "munyutu-j"}, {"name": "Kasseem Njie", "number": "", "position": "MID", "id": "njie-k"}, {"name": "Fredrick Osei", "number": "", "position": "FWD", "id": "osei-f"}, {"name": "Bailey Parnham", "number": "", "position": "DEF", "id": "parnham-b"}, {"name": "Reece Randall", "number": "", "position": "MID", "id": "randall-r"}, {"name": "Luca Turcanu", "number": "", "position": "MID", "id": "turcanu-l"}, {"name": "Tamim Ullah", "number": "", "position": "MID", "id": "ullah-m"}, {"name": "Morgan Wallace", "number": "", "position": "DEF", "id": "wallace-m"}, {"name": "Maximus Waterhouse", "number": "", "position": "DEF", "id": "waterhouse-m"}, {"name": "Emily Webber", "number": "", "position": "DEF", "id": "webber-e"}, {"name": "Tawfeeq Yussif", "number": "", "position": "MID", "id": "yussif-t"}], "training": [], "tablehist": [{"date": "2026-10-04", "of": 13, "p": 3, "pos": 6, "pts": 5, "id": "2026-10-04"}, {"date": "2026-10-11", "of": 13, "p": 4, "pos": 6, "pts": 8, "id": "2026-10-11"}, {"date": "2026-10-18", "pos": 4, "of": 13, "pts": 11, "p": 5, "id": "2026-10-18"}], "table": {"rows": [{"team": "Fairlands Youth U16 Yellows", "p": 6, "w": 6, "d": 0, "l": 0, "gf": 36, "ga": 6, "gd": 30, "pts": 18}, {"team": "Wormley Rovers Youth U16 Greys", "p": 6, "w": 5, "d": 0, "l": 1, "gf": 27, "ga": 16, "gd": 11, "pts": 15}, {"team": "Harlow Tekkers U16 Blacks", "p": 5, "w": 4, "d": 0, "l": 1, "gf": 26, "ga": 9, "gd": 17, "pts": 12}, {"team": "Risden Wood U16 Colts", "p": 5, "w": 3, "d": 2, "l": 0, "gf": 20, "ga": 10, "gd": 10, "pts": 11}, {"team": "LGCE Youth U16 Silver", "p": 5, "w": 3, "d": 1, "l": 1, "gf": 24, "ga": 7, "gd": 17, "pts": 10}, {"team": "Welwyn Pegasus U16 Cyans", "p": 6, "w": 3, "d": 0, "l": 3, "gf": 9, "ga": 14, "gd": -5, "pts": 9}, {"team": "Thorley Manor U16 White", "p": 4, "w": 2, "d": 1, "l": 1, "gf": 18, "ga": 6, "gd": 12, "pts": 7}, {"team": "Buntingford Cougars U16 Whites", "p": 6, "w": 2, "d": 0, "l": 4, "gf": 12, "ga": 25, "gd": -13, "pts": 6}, {"team": "BSC FC U16 Athletics", "p": 5, "w": 1, "d": 1, "l": 3, "gf": 10, "ga": 12, "gd": -2, "pts": 4}, {"team": "Bedwell Rangers U16 Roma", "p": 6, "w": 1, "d": 0, "l": 5, "gf": 8, "ga": 33, "gd": -25, "pts": 3}, {"team": "Bengeo Tigers U16 Sumatrans", "p": 3, "w": 0, "d": 1, "l": 2, "gf": 6, "ga": 15, "gd": -9, "pts": 1}, {"team": "Bury Rangers U16 Stripes", "p": 5, "w": 0, "d": 0, "l": 5, "gf": 7, "ga": 26, "gd": -19, "pts": 0}, {"team": "Bury Rangers U16 Blues", "p": 4, "w": 0, "d": 0, "l": 4, "gf": 7, "ga": 31, "gd": -24, "pts": 0}], "source": "https://mitoofootball.com/LeagueTab.cfm?TblName=Matches&DivisionID=998&LeagueCode=MHRML2026", "updated": "2026-10-18"}}</script>
+<script type="application/json" id="snapshot">{"asOf": "2026-10-18", "matches": [{"appearances": ["munyutu-j", "osei-f", "turcanu-l", "agyapong-denteh-d", "allen-s", "baldwin-a", "haigh-g", "kassim-i", "knox-o", "njie-k", "parnham-b", "randall-r", "waterhouse-m", "webber-e", "yussif-t"], "assists": {"munyutu-j": 1, "njie-k": 1, "osei-f": 1, "randall-r": 1}, "availability": {}, "cards": {}, "competition": "League", "date": "2026-09-13", "goalsAgainst": 4, "goalsFor": 4, "kickoff": "10:00", "kit": "", "lineup": [], "meet": "", "opponent": "Bengeo Tigers U16 Sumatrans", "ownGoals": 0, "potm": "munyutu-j", "ratings": {"agyapong-denteh-d": 6, "allen-s": 6, "baldwin-a": 6, "haigh-g": 7, "kassim-i": 6, "knox-o": 6, "munyutu-j": 8, "njie-k": 6, "osei-f": 8, "parnham-b": 6, "randall-r": 6, "turcanu-l": 7, "waterhouse-m": 6, "webber-e": 7, "yussif-t": 7}, "scorers": {"munyutu-j": 1, "osei-f": 2, "turcanu-l": 1}, "status": "played", "subs": ["osei-f", "turcanu-l", "allen-s"], "venue": "A", "venueNotes": "", "id": "m-2026-09-13-bengeo"}, {"appearances": ["munyutu-j", "osei-f", "turcanu-l", "agyapong-denteh-d", "allen-s", "baldwin-a", "haigh-g", "kassim-i", "knox-o", "njie-k", "parnham-b", "randall-r", "ullah-m", "wallace-m", "waterhouse-m", "webber-e", "yussif-t"], "assists": {"osei-f": 2}, "availability": {}, "cards": {}, "competition": "League", "date": "2026-09-20", "goalsAgainst": 2, "goalsFor": 2, "kickoff": "12:30", "kit": "Red Kit", "lineup": [], "meet": "12:00", "opponent": "BSC FC U16 Athletics", "ownGoals": 1, "potm": "turcanu-l", "ratings": {"agyapong-denteh-d": 6, "allen-s": 6, "baldwin-a": 7, "haigh-g": 6, "kassim-i": 6, "knox-o": 6, "munyutu-j": 6, "njie-k": 6, "osei-f": 6, "parnham-b": 6, "randall-r": 7, "turcanu-l": 7, "ullah-m": 6, "wallace-m": 6, "waterhouse-m": 6, "webber-e": 6, "yussif-t": 6}, "scorers": {"osei-f": 1}, "status": "played", "subs": ["agyapong-denteh-d", "ullah-m", "njie-k", "parnham-b", "webber-e"], "venue": "H", "venueNotes": "Please park in Bowls Club car park our pitch is the top pitch behind the club this week.", "id": "m-2026-09-20-bsc"}, {"appearances": ["baldwin-a", "parnham-b", "webber-e", "njie-k", "turcanu-l", "wallace-m", "knox-o", "randall-r", "allen-s", "ullah-m", "yussif-t", "agyapong-denteh-d", "osei-f", "haigh-g", "kassim-i", "munyutu-j", "waterhouse-m"], "assists": {"osei-f": 1, "waterhouse-m": 1, "yussif-t": 1}, "availability": {"agyapong-denteh-d": "in", "allen-s": "in", "baldwin-a": "in", "haigh-g": "in", "kassim-i": "in", "knox-o": "in", "munyutu-j": "in", "njie-k": "in", "osei-f": "in", "parnham-b": "in", "randall-r": "in", "turcanu-l": "in", "ullah-m": "in", "wallace-m": "in", "waterhouse-m": "in", "webber-e": "in", "yussif-t": "in"}, "cards": {}, "competition": "League", "date": "2026-10-04", "goalsAgainst": 2, "goalsFor": 4, "kickoff": "", "kit": "Blue", "lineup": ["baldwin-a", "parnham-b", "webber-e", "njie-k", "turcanu-l", "wallace-m", "knox-o", "randall-r", "allen-s", "ullah-m", "yussif-t"], "meet": "14:00", "opponent": "Bedwell Rangers U16 Roma", "ownGoals": 0, "potm": "osei-f", "ratings": {"agyapong-denteh-d": 7, "allen-s": 7, "baldwin-a": 7, "haigh-g": 6, "kassim-i": 6, "knox-o": 6, "munyutu-j": 6, "njie-k": 7, "osei-f": 9, "parnham-b": 6, "randall-r": 7, "turcanu-l": 6, "ullah-m": 7, "wallace-m": 7, "waterhouse-m": 7, "webber-e": 7, "yussif-t": 7}, "scorers": {"osei-f": 3, "yussif-t": 1}, "status": "played", "subs": ["agyapong-denteh-d", "osei-f", "haigh-g", "kassim-i", "munyutu-j", "waterhouse-m"], "venue": "A", "venueNotes": "", "id": "m-2026-10-04-bedwell"}, {"appearances": ["baldwin-a", "osei-f", "haigh-g", "agyapong-denteh-d", "munyutu-j", "kassim-i", "wallace-m", "waterhouse-m", "randall-r", "allen-s", "yussif-t", "knox-o", "turcanu-l", "ullah-m"], "assists": {"munyutu-j": 1, "yussif-t": 1}, "availability": {"agyapong-denteh-d": "in", "allen-s": "in", "baldwin-a": "in", "haigh-g": "in", "kassim-i": "in", "knox-o": "in", "munyutu-j": "in", "njie-k": "out", "osei-f": "in", "parnham-b": "out", "randall-r": "in", "turcanu-l": "in", "ullah-m": "in", "wallace-m": "in", "waterhouse-m": "in", "webber-e": "out", "yussif-t": "in"}, "cards": {}, "competition": "League", "date": "2026-10-11", "goalsAgainst": 0, "goalsFor": 2, "kickoff": "10:00", "kit": "Red Kit", "lineup": ["baldwin-a", "agyapong-denteh-d", "osei-f", "haigh-g", "kassim-i", "munyutu-j", "waterhouse-m", "wallace-m", "randall-r", "ullah-m", "allen-s"], "meet": "09:30", "opponent": "Welwyn Pegasus U16 Cyans", "ownGoals": 0, "potm": "waterhouse-m", "ratings": {"agyapong-denteh-d": 6, "allen-s": 6, "baldwin-a": 8, "haigh-g": 6, "kassim-i": 7, "knox-o": 7, "munyutu-j": 6, "osei-f": 7, "randall-r": 6, "turcanu-l": 7, "ullah-m": 7, "wallace-m": 7, "waterhouse-m": 9, "yussif-t": 7}, "scorers": {"osei-f": 2}, "status": "played", "subs": ["knox-o", "turcanu-l", "yussif-t"], "venue": "H", "venueNotes": "Please park in Bowls Club car park our pitch is the top pitch behind the club this week.", "id": "m-2026-10-11-welwyn"}, {"appearances": ["baldwin-a", "parnham-b", "agyapong-denteh-d", "webber-e", "osei-f", "njie-k", "turcanu-l", "waterhouse-m", "knox-o", "yussif-t", "randall-r", "allen-s", "haigh-g", "kassim-i", "munyutu-j", "ullah-m", "wallace-m"], "assists": {"agyapong-denteh-d": 1, "njie-k": 1, "parnham-b": 1, "randall-r": 1, "wallace-m": 1, "yussif-t": 3}, "availability": {"agyapong-denteh-d": "in", "allen-s": "in", "baldwin-a": "in", "haigh-g": "in", "kassim-i": "in", "knox-o": "in", "munyutu-j": "in", "njie-k": "in", "osei-f": "in", "parnham-b": "in", "randall-r": "in", "turcanu-l": "in", "ullah-m": "in", "wallace-m": "in", "waterhouse-m": "in", "webber-e": "in", "yussif-t": "in"}, "cards": {}, "competition": "League", "date": "2026-10-18", "formation": "4-3-3", "goalsAgainst": 2, "goalsFor": 8, "kickoff": "14:00", "kit": "Blue", "lineup": ["baldwin-a", "parnham-b", "agyapong-denteh-d", "webber-e", "osei-f", "njie-k", "turcanu-l", "waterhouse-m", "knox-o", "yussif-t", "randall-r"], "meet": "13:30", "opponent": "Bury Rangers U16 Stripes", "ownGoals": 0, "pitch": ["baldwin-a", "parnham-b", "webber-e", "waterhouse-m", "knox-o", "yussif-t", "njie-k", "randall-r", "turcanu-l", "osei-f", "agyapong-denteh-d"], "potm": "osei-f", "ratings": {"agyapong-denteh-d": 7, "allen-s": 7, "baldwin-a": 7, "haigh-g": 7, "kassim-i": 8, "knox-o": 7, "munyutu-j": 7, "njie-k": 8, "osei-f": 9, "parnham-b": 7, "randall-r": 7, "turcanu-l": 7, "wallace-m": 7, "waterhouse-m": 7, "webber-e": 8, "yussif-t": 7}, "scorers": {"kassim-i": 1, "osei-f": 7}, "status": "played", "subs": ["allen-s", "haigh-g", "kassim-i", "munyutu-j", "ullah-m", "wallace-m"], "venue": "A", "venueNotes": "", "id": "m-2026-10-18-bury-stripes"}, {"appearances": [], "assists": {}, "availability": {}, "cards": {}, "competition": "League", "date": "2026-10-25", "formation": "4-3-3", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "12:15", "kit": "TBC", "lineup": [], "meet": "11:45", "opponent": "LGCE Youth U16 Silver", "ownGoals": 0, "pitch": [], "potm": "", "ratings": {}, "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "venueNotes": "TBC", "id": "m-2026-10-25-lgce"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "BSC FC U16 Athletics", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-bsc"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Buntingford Cougars U16 Whites", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-buntingford"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bury Rangers U16 Blues", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-bury-blues"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Fairlands Youth U16 Yellows", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-fairlands"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Harlow Tekkers U16 Blacks", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-harlow"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Thorley Manor U16 White", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-thorley"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Welwyn Pegasus U16 Cyans", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-welwyn"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Wormley Rovers Youth U16 Greys", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "A", "id": "tbs-a-wormley"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bedwell Rangers U16 Roma", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bedwell"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bengeo Tigers U16 Sumatrans", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bengeo"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Buntingford Cougars U16 Whites", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-buntingford"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bury Rangers U16 Blues", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bury-blues"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Bury Rangers U16 Stripes", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-bury-stripes"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Fairlands Youth U16 Yellows", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-fairlands"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Harlow Tekkers U16 Blacks", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-harlow"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "LGCE Youth U16 Silver", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-lgce"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Thorley Manor U16 White", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-thorley"}, {"appearances": [], "competition": "League", "date": "", "goalsAgainst": 0, "goalsFor": 0, "kickoff": "", "opponent": "Wormley Rovers Youth U16 Greys", "ownGoals": 0, "potm": "", "scorers": {}, "status": "upcoming", "subs": [], "venue": "H", "id": "tbs-h-wormley"}], "players": [{"name": "David Denteh", "number": "", "position": "FWD", "id": "agyapong-denteh-d"}, {"name": "Stanley Allen", "number": "", "position": "DEF", "id": "allen-s"}, {"name": "Aleksander Baldwin", "number": "", "position": "GK", "id": "baldwin-a"}, {"name": "George Haigh", "number": "", "position": "DEF", "id": "haigh-g"}, {"name": "Iddriss Kassim", "number": "", "position": "MID", "id": "kassim-i"}, {"name": "Oscar Knox", "number": "", "position": "DEF", "id": "knox-o"}, {"name": "JohnPaul Munyutu", "number": "", "position": "FWD", "id": "munyutu-j"}, {"name": "Kasseem Njie", "number": "", "position": "MID", "id": "njie-k"}, {"name": "Fredrick Osei", "number": "", "position": "FWD", "id": "osei-f"}, {"name": "Bailey Parnham", "number": "", "position": "DEF", "id": "parnham-b"}, {"name": "Reece Randall", "number": "", "position": "MID", "id": "randall-r"}, {"name": "Luca Turcanu", "number": "", "position": "MID", "id": "turcanu-l"}, {"name": "Tamim Ullah", "number": "", "position": "MID", "id": "ullah-m"}, {"name": "Morgan Wallace", "number": "", "position": "DEF", "id": "wallace-m"}, {"name": "Maximus Waterhouse", "number": "", "position": "DEF", "id": "waterhouse-m"}, {"name": "Emily Webber", "number": "", "position": "DEF", "id": "webber-e"}, {"name": "Tawfeeq Yussif", "number": "", "position": "MID", "id": "yussif-t"}], "training": [], "tablehist": [{"date": "2026-10-04", "of": 13, "p": 3, "pos": 6, "pts": 5, "id": "2026-10-04"}, {"date": "2026-10-11", "of": 13, "p": 4, "pos": 6, "pts": 8, "id": "2026-10-11"}, {"date": "2026-10-18", "pos": 4, "of": 13, "pts": 11, "p": 5, "id": "2026-10-18"}], "table": {"rows": [{"team": "Fairlands Youth U16 Yellows", "p": 6, "w": 6, "d": 0, "l": 0, "gf": 36, "ga": 6, "gd": 30, "pts": 18}, {"team": "Wormley Rovers Youth U16 Greys", "p": 6, "w": 5, "d": 0, "l": 1, "gf": 27, "ga": 16, "gd": 11, "pts": 15}, {"team": "Harlow Tekkers U16 Blacks", "p": 5, "w": 4, "d": 0, "l": 1, "gf": 26, "ga": 9, "gd": 17, "pts": 12}, {"team": "Risden Wood U16 Colts", "p": 5, "w": 3, "d": 2, "l": 0, "gf": 20, "ga": 10, "gd": 10, "pts": 11}, {"team": "LGCE Youth U16 Silver", "p": 5, "w": 3, "d": 1, "l": 1, "gf": 24, "ga": 7, "gd": 17, "pts": 10}, {"team": "Welwyn Pegasus U16 Cyans", "p": 6, "w": 3, "d": 0, "l": 3, "gf": 9, "ga": 14, "gd": -5, "pts": 9}, {"team": "Thorley Manor U16 White", "p": 4, "w": 2, "d": 1, "l": 1, "gf": 18, "ga": 6, "gd": 12, "pts": 7}, {"team": "BSC FC U16 Athletics", "p": 6, "w": 2, "d": 1, "l": 3, "gf": 16, "ga": 16, "gd": 0, "pts": 7}, {"team": "Buntingford Cougars U16 Whites", "p": 6, "w": 2, "d": 0, "l": 4, "gf": 12, "ga": 25, "gd": -13, "pts": 6}, {"team": "Bedwell Rangers U16 Roma", "p": 6, "w": 1, "d": 0, "l": 5, "gf": 8, "ga": 33, "gd": -25, "pts": 3}, {"team": "Bengeo Tigers U16 Sumatrans", "p": 4, "w": 0, "d": 1, "l": 3, "gf": 10, "ga": 21, "gd": -11, "pts": 1}, {"team": "Bury Rangers U16 Stripes", "p": 5, "w": 0, "d": 0, "l": 5, "gf": 7, "ga": 26, "gd": -19, "pts": 0}, {"team": "Bury Rangers U16 Blues", "p": 4, "w": 0, "d": 0, "l": 4, "gf": 7, "ga": 31, "gd": -24, "pts": 0}], "source": "https://mitoofootball.com/LeagueTab.cfm?TblName=Matches&DivisionID=998&LeagueCode=MHRML2026", "updated": "2026-10-18"}, "results": {"rows": [{"date": "2026-09-13", "home": "BSC FC U16 Athletics", "away": "Fairlands Youth U16 Yellows", "hs": 0, "as": 4}, {"date": "2026-09-13", "home": "Bedwell Rangers U16 Roma", "away": "Wormley Rovers Youth U16 Greys", "hs": 1, "as": 5}, {"date": "2026-09-13", "home": "Bengeo Tigers U16 Sumatrans", "away": "Risden Wood U16 Colts", "hs": 4, "as": 4}, {"date": "2026-09-13", "home": "LGCE Youth U16 Silver", "away": "Thorley Manor U16 White", "hs": 0, "as": 0}, {"date": "2026-09-13", "home": "Welwyn Pegasus U16 Cyans", "away": "Buntingford Cougars U16 Whites", "hs": 2, "as": 1}, {"date": "2026-09-20", "home": "Buntingford Cougars U16 Whites", "away": "LGCE Youth U16 Silver", "hs": 0, "as": 5}, {"date": "2026-09-20", "home": "Fairlands Youth U16 Yellows", "away": "Welwyn Pegasus U16 Cyans", "hs": 4, "as": 2}, {"date": "2026-09-20", "home": "Harlow Tekkers U16 Blacks", "away": "Bedwell Rangers U16 Roma", "hs": 7, "as": 1}, {"date": "2026-09-20", "home": "Risden Wood U16 Colts", "away": "BSC FC U16 Athletics", "hs": 2, "as": 2}, {"date": "2026-09-20", "home": "Wormley Rovers Youth U16 Greys", "away": "Bury Rangers U16 Stripes", "hs": 7, "as": 1}, {"date": "2026-09-27", "home": "BSC FC U16 Athletics", "away": "Bedwell Rangers U16 Roma", "hs": 1, "as": 2}, {"date": "2026-09-27", "home": "Bury Rangers U16 Stripes", "away": "Fairlands Youth U16 Yellows", "hs": 1, "as": 5}, {"date": "2026-09-27", "home": "Harlow Tekkers U16 Blacks", "away": "Wormley Rovers Youth U16 Greys", "hs": 2, "as": 3}, {"date": "2026-09-27", "home": "LGCE Youth U16 Silver", "away": "Bengeo Tigers U16 Sumatrans", "hs": 5, "as": 1}, {"date": "2026-09-27", "home": "Thorley Manor U16 White", "away": "Buntingford Cougars U16 Whites", "hs": 7, "as": 2}, {"date": "2026-09-27", "home": "Welwyn Pegasus U16 Cyans", "away": "Bury Rangers U16 Blues", "hs": 3, "as": 1}, {"date": "2026-10-04", "home": "Bedwell Rangers U16 Roma", "away": "Risden Wood U16 Colts", "hs": 2, "as": 4}, {"date": "2026-10-04", "home": "Bengeo Tigers U16 Sumatrans", "away": "Harlow Tekkers U16 Blacks", "hs": 1, "as": 6}, {"date": "2026-10-04", "home": "Buntingford Cougars U16 Whites", "away": "Fairlands Youth U16 Yellows", "hs": 0, "as": 6}, {"date": "2026-10-04", "home": "LGCE Youth U16 Silver", "away": "BSC FC U16 Athletics", "hs": 1, "as": 5}, {"date": "2026-10-04", "home": "Welwyn Pegasus U16 Cyans", "away": "Bury Rangers U16 Stripes", "hs": 1, "as": 0}, {"date": "2026-10-04", "home": "Wormley Rovers Youth U16 Greys", "away": "Bury Rangers U16 Blues", "hs": 9, "as": 2}, {"date": "2026-10-11", "home": "Bedwell Rangers U16 Roma", "away": "LGCE Youth U16 Silver", "hs": 1, "as": 13}, {"date": "2026-10-11", "home": "Bury Rangers U16 Blues", "away": "Buntingford Cougars U16 Whites", "hs": 4, "as": 6}, {"date": "2026-10-11", "home": "Fairlands Youth U16 Yellows", "away": "Thorley Manor U16 White", "hs": 4, "as": 3}, {"date": "2026-10-11", "home": "Harlow Tekkers U16 Blacks", "away": "Bury Rangers U16 Stripes", "hs": 5, "as": 3}, {"date": "2026-10-11", "home": "Risden Wood U16 Colts", "away": "Welwyn Pegasus U16 Cyans", "hs": 2, "as": 0}, {"date": "2026-10-11", "home": "Wormley Rovers Youth U16 Greys", "away": "BSC FC U16 Athletics", "hs": 3, "as": 2}, {"date": "2026-10-18", "home": "BSC FC U16 Athletics", "away": "Bengeo Tigers U16 Sumatrans", "hs": 6, "as": 4}, {"date": "2026-10-18", "home": "Buntingford Cougars U16 Whites", "away": "Bedwell Rangers U16 Roma", "hs": 3, "as": 1}, {"date": "2026-10-18", "home": "Bury Rangers U16 Stripes", "away": "Risden Wood U16 Colts", "hs": 2, "as": 8}, {"date": "2026-10-18", "home": "Fairlands Youth U16 Yellows", "away": "Bury Rangers U16 Blues", "hs": 13, "as": 0}, {"date": "2026-10-18", "home": "Thorley Manor U16 White", "away": "Wormley Rovers Youth U16 Greys", "hs": 8, "as": 0}, {"date": "2026-10-18", "home": "Welwyn Pegasus U16 Cyans", "away": "Harlow Tekkers U16 Blacks", "hs": 1, "as": 6}], "updated": "2026-10-18", "source": "https://mitoofootball.com/ResultsGrid.cfm?DivisionID=998&LeagueCode=MHRML2026"}}</script>
 <script>
 ['nojs','static','snav'].forEach(i=>{const e=document.getElementById(i); if(e) e.remove();});
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const US = 'Risden Wood';
-const state = { matches:[], players:[], table:null, training:[], tablehist:[], tab:'home', fx:'all', loaded:{m:false,p:false,t:false,h:false}, db:null };
+const state = { matches:[], players:[], table:null, results:null, training:[], tablehist:[], tab:'home', fx:'all', loaded:{m:false,p:false,t:false,h:false}, db:null };
 
 /* ---------- helpers ---------- */
 function todayISO(){ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
@@ -2294,9 +2875,49 @@ function tableHTML(){
   if(!t||!t.rows?.length) return `<div class="empty-state">No league table saved yet.</div>`;
   return `<div class="tblwrap"><table>
     <thead><tr><th>Pos</th><th class="team">Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr></thead>
-    <tbody>${t.rows.map((r,i)=>`<tr class="${r.team.includes(US)?'us':''}"><td>${i+1}</td><td class="team">${esc(r.team.replace(/ U16 /,' '))}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gd>0?'+':''}${r.gd}</td><td class="pts">${r.pts}</td></tr>`).join('')}</tbody>
+    <tbody>${t.rows.map((r,i)=>`<tr class="click ${r.team.includes(US)?'us':''}" data-team="${esc(slug(r.team))}" tabindex="0"><td>${i+1}</td><td class="team">${esc(r.team.replace(/ U16 /,' '))}</td><td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gd>0?'+':''}${r.gd}</td><td class="pts">${r.pts}</td></tr>`).join('')}</tbody>
   </table></div>
-  <p class="note">Snapshot of the official table from ${esc(fmtDate(t.updated,{day:'numeric',month:'long',year:'numeric'}))}. <a href="${esc(t.source)}" target="_blank" rel="noopener">Open the live table on Mitoo</a></p>`;
+  <p class="note">${state.results?.rows?.length?'Tap a team to see their results. ':''}Snapshot of the official table from ${esc(fmtDate(t.updated,{day:'numeric',month:'long',year:'numeric'}))}. <a href="${esc(t.source)}" target="_blank" rel="noopener">Open the live table on Mitoo</a></p>`;
+}
+
+/* ---------- sheet: another team's results ---------- */
+function shortTeam(n){ return (n||'').replace(/ U16 /,' '); }
+function teamSheetHTML(id){
+  const t=state.table, rows=t?.rows||[], i=rows.findIndex(r=>slug(r.team)===id); if(i<0) return null;
+  const r=rows[i], name=r.team;
+  const games=(state.results?.rows||[]).filter(g=>g.home===name||g.away===name)
+    .map(g=>{ const home=g.home===name, f=home?+g.hs:+g.as, a=home?+g.as:+g.hs; return {date:g.date, opp:home?g.away:g.home, home, f, a, res:f>a?'W':f<a?'L':'D'}; })
+    .sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  const form=games.slice(0,5).reverse();
+  const next=name.includes(US)?null:notPlayed().find(m=>m.date&&oppKey(m.opponent)===oppKey(name));
+  const met=name.includes(US)?[]:played().filter(m=>oppKey(m.opponent)===oppKey(name));
+  const list=games.length?games.map(g=>`
+    <div class="row res ${g.res}">
+      <div class="dt"><div class="d">${g.date?dObj(g.date).getDate():'?'}</div><div class="m">${g.date?fmtDate(g.date,{month:'short'}):'TBC'}</div></div>
+      <div class="mid"><div class="opp ${g.opp.includes(US)?'usopp':''}">${g.home?'v':'at'} ${esc(shortTeam(g.opp))}</div>
+        <div class="sub"><span class="tag">${g.home?'Home':'Away'}</span></div></div>
+      <div class="score">${g.f}–${g.a}</div>
+    </div>`).join(''):`<div class="empty-state">No results on Mitoo yet.</div>`;
+  return `
+    <p class="note" style="margin:10px 0 0">${ordinal(i+1)} of ${rows.length} in the league</p>
+    <div class="stats pstats">
+      <div class="stat"><div class="n">${r.pts}</div><div class="l">Points</div></div>
+      <div class="stat"><div class="n">${r.p}</div><div class="l">Played</div></div>
+      <div class="stat"><div class="n">${r.w}-${r.d}-${r.l}</div><div class="l">W-D-L</div></div>
+      <div class="stat"><div class="n">${r.gf}:${r.ga}</div><div class="l">Goals</div></div>
+    </div>
+    ${form.length?`<div class="formrow" style="border-top:0;margin-top:6px;padding-top:0"><span class="l" style="color:var(--muted);font-size:.85rem">Form, oldest to newest</span><span class="form">${form.map(g=>`<span class="fp ${g.res}">${g.res}</span>`).join('')}</span></div>`:''}
+    ${next?`<div class="banner" style="margin-top:12px">Colts play them next: ${esc(fmtDate(next.date,{weekday:'long',day:'numeric',month:'long'}))}, ${next.venue==='H'?'at home':'away'}${next.kickoff?`, KO ${esc(next.kickoff)}`:''}.</div>`:''}
+    ${met.length?`<p class="note">Colts v them so far: ${met.map(m=>`${result(m)} ${m.goalsFor}–${m.goalsAgainst}`).join(', ')}</p>`:''}
+    <h2 class="h2">Results</h2><div class="list">${list}</div>
+    <p class="note">Results from Mitoo${state.results?.updated?`, as of ${esc(fmtDate(state.results.updated,{day:'numeric',month:'long'}))}`:''}.</p>`;
+}
+function openTeam(id){
+  const body=teamSheetHTML(id); if(body==null) return;
+  const r=state.table.rows.find(x=>slug(x.team)===id);
+  sheetMode='team'; $('#sheetTitle').textContent=shortTeam(r.team);
+  $('#sheetBody').innerHTML=body; $('#sheetFoot').innerHTML=`<button class="btn grow" data-close>Close</button>`;
+  if(!sheet.open) sheet.showModal(); $('.sheet-scroll').scrollTop=0;
 }
 
 /* ---------- sheet: match ---------- */
@@ -2666,13 +3287,14 @@ new MutationObserver(lockSheet).observe(document.getElementById('sheet'),{childL
 
 /* ---------- events ---------- */
 document.addEventListener('click', async e=>{
-  const t=e.target.closest('button, tr[data-player], tr[data-profile]'); if(!t) return;
+  const t=e.target.closest('button, tr[data-player], tr[data-profile], tr[data-team]'); if(!t) return;
   if(state.ro && t.matches(RO_BLOCK)){ e.preventDefault(); toast('View only: you can’t make changes'); return; }
   if(t.dataset.tab){ state.tab=t.dataset.tab; renderPanel(); window.scrollTo(0,0); return; }
   if(t.dataset.fx){ state.fx=t.dataset.fx; renderPanel(); return; }
   if(t.dataset.edit){ openMatch(t.dataset.edit, t.dataset.mt); return; }
   if(t.dataset.share){ openMatch(t.dataset.share); openShare(); return; }
   if(t.dataset.profile){ openProfile(t.dataset.profile); return; }
+  if(t.dataset.team){ openTeam(t.dataset.team); return; }
   if(t.id==='editPlayerBtn'){ openPlayer(t.dataset.pid); return; }
   if(t.dataset.player){ openPlayer(t.dataset.player); return; }
   if(t.id==='fab'){ state.tab==='squad'?openPlayer(null):openMatch(null); return; }
@@ -2726,7 +3348,7 @@ document.addEventListener('click', async e=>{
   }
 });
 document.addEventListener('keydown', e=>{
-  if(e.key==='Enter'){ const r=e.target.closest?.('tr[data-profile]'); if(r) openProfile(r.dataset.profile);
+  if(e.key==='Enter'){ const r=e.target.closest?.('tr[data-profile]'); if(r) openProfile(r.dataset.profile); const tr=e.target.closest?.('tr[data-team]'); if(tr) openTeam(tr.dataset.team);
     if(e.target.id==='newPlayer'){ e.preventDefault(); $('#addPlayerBtn').click(); } }
 });
 sheet.addEventListener('input', e=>{
@@ -2749,7 +3371,7 @@ render();
     let snap=null; try{ snap=JSON.parse(document.getElementById('snapshot').textContent); }catch(e){}
     state.ro=true; state.snap=true; document.body.classList.add('ro');
     if(snap){
-      state.matches=snap.matches||[]; state.players=snap.players||[]; state.table=snap.table||null;
+      state.matches=snap.matches||[]; state.players=snap.players||[]; state.table=snap.table||null; state.results=snap.results||null;
       state.training=snap.training||[]; state.tablehist=snap.tablehist||[];
       state.loaded.m=state.loaded.p=state.loaded.t=state.loaded.h=true;
       const d=new Date(snap.asOf+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
@@ -2768,6 +3390,7 @@ render();
   db.collection('matches').onSnapshot(s=>{ state.matches=s.docs.map(d=>({id:d.id,...d.data()})); state.loaded.m=true; render(); }, onErr);
   db.collection('players').onSnapshot(s=>{ state.players=s.docs.map(d=>({id:d.id,...d.data()})); state.loaded.p=true; render(); if(sheetMode==='match'&&draft&&mtab!=='details') renderMatchSheet(); }, onErr);
   db.doc('league/table').onSnapshot(s=>{ state.table=s.exists?s.data():null; render(); snapshotTable(); }, onErr);
+  db.doc('league/results').onSnapshot(s=>{ state.results=s.exists?s.data():null; render(); }, onErr);
   db.collection('training').onSnapshot(s=>{ state.training=s.docs.map(d=>({id:d.id,...d.data()})); state.loaded.t=true; render(); if(sheetMode==='training'&&tdraft) renderTrainingSheet(); }, onErr);
   db.collection('tablehist').onSnapshot(s=>{ state.tablehist=s.docs.map(d=>({id:d.id,...d.data()})); state.loaded.h=true; render(); snapshotTable(); }, onErr);
 })();
